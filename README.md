@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/akhilcj22/akhilcj22/main/assets/profile-banner.svg" alt="Akhil C J — Python Developer" width="100%" />
+<img src="https://raw.githubusercontent.com/akhilcj22/akhilcj22/main/assets/profile-banner.svg" alt="Python Developer" width="100%" />
 
 ### Python Developer · Frappe & ERPNext
 
-I build business software, backend services, and tools that solve practical problems.
+I build business software, backend services, and practical digital solutions.
 
 [GitHub](https://github.com/akhilcj22) · [LinkedIn](https://www.linkedin.com/in/akhilcj22) · [Email](mailto:akhilcj2226@gmail.com) · Kerala, India
 
@@ -14,7 +14,7 @@ I build business software, backend services, and tools that solve practical prob
 
 ### About
 
-Software developer focused on **Python, Frappe, and ERPNext**. I work on custom ERP solutions, APIs, integrations, and full-stack applications.
+Software developer focused on **Python, Frappe, and ERPNext**, with experience in ERP customizations, APIs, integrations, and full-stack development.
 
 ### Technologies
 
@@ -28,15 +28,6 @@ Software developer focused on **Python, Frappe, and ERPNext**. I work on custom 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-### Selected Work
-
-| Project | Description |
-|---|---|
-| [DailyDev Tracker](https://github.com/akhilcj22/dailydev-tracker) | VS Code extension for task and time tracking. |
-| [Portfolio](https://github.com/akhilcj22/portfolio) | Personal website and project showcase. |
-| [Legal Assistance System](https://github.com/akhilcj22/automated-legal-assistance-and-advisory-system) | Prototype for digital legal information and complaint workflows. |
-| [BERT Sentiment Analysis](https://github.com/akhilcj22/Sentiment-Analysis-Project-using-BERT) | Review sentiment classification with multilingual BERT. |
 
 ---
 
